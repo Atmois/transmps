@@ -3,7 +3,7 @@
   "partyBreakdown": {
     "Labour": {
       "signatures": 94,
-      "totalMPsInParliament": 404,
+      "totalMPsInParliament": 405,
       "percentageSigned": 23
     },
     "Lib Dem": {
@@ -18,8 +18,8 @@
     },
     "Independent": {
       "signatures": 2,
-      "totalMPsInParliament": 12,
-      "percentageSigned": 17
+      "totalMPsInParliament": 11,
+      "percentageSigned": 18
     },
     "SNP": {
       "signatures": 8,
